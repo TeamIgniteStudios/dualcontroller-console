@@ -1,0 +1,39 @@
+[gd_scene load_steps=5 format=3 uid="uid://3glvjrgf4lir"]
+
+[ext_resource type="PackedScene" uid="uid://bo8bwwhkf1i7d" path="res://scenes/player1.tscn" id="1_0wfyh"]
+[ext_resource type="Script" uid="uid://bdpy38kaquk86" path="res://scripts/main_scene.gd" id="1_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://duteg50q7smrr" path="res://scenes/player2.tscn" id="2_sugp2"]
+[ext_resource type="Script" uid="uid://b7vgw1pt3uo3l" path="res://scripts/windows.gd" id="3_sugp2"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1_jyhfs")
+
+[node name="Window 1" type="Window" parent="."]
+oversampling_override = 1.0
+title = "Player 1"
+position = Vector2i(1035, 345)
+size = Vector2i(250, 250)
+unresizable = true
+maximize_disabled = true
+script = ExtResource("3_sugp2")
+
+[node name="Camera2D" type="Camera2D" parent="Window 1"]
+position = Vector2(-200, 0)
+
+[node name="Window 2" type="Window" parent="."]
+oversampling_override = 1.0
+title = "Player 2"
+position = Vector2i(635, 345)
+size = Vector2i(250, 250)
+unresizable = true
+maximize_disabled = true
+script = ExtResource("3_sugp2")
+
+[node name="Camera2D" type="Camera2D" parent="Window 2"]
+position = Vector2(200, 0)
+
+[node name="Player 1" parent="." instance=ExtResource("1_0wfyh")]
+position = Vector2(-200, 0)
+
+[node name="Player 2" parent="." instance=ExtResource("2_sugp2")]
+position = Vector2(200, 0)

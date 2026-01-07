@@ -1,3 +1,7 @@
-[gd_scene format=3 uid="uid://b5vgegdsecrt3"]
+[gd_scene load_steps=2 format=3 uid="uid://b5vgegdsecrt3"]
+
+[ext_resource type="Script" uid="uid://ymdrpdrgmk5j" path="res://scripts/initialize.gd" id="1_5f4mw"]
 
 [node name="Initialize" type="Node"]
+script = ExtResource("1_5f4mw")
+scene = "uid://3glvjrgf4lir"
