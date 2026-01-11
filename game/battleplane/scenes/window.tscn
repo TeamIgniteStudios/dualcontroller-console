@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3 uid="uid://ccy0no6s2srl6"]
+
+[ext_resource type="Script" uid="uid://b7vgw1pt3uo3l" path="res://scripts/windows.gd" id="1_oya5r"]
+
+[node name="Window" type="Window"]
+oversampling_override = 1.0
+title = "Player "
+initial_position = 3
+size = Vector2i(640, 360)
+current_screen = 2
+unresizable = true
+borderless = true
+always_on_top = true
+unfocusable = true
+maximize_disabled = true
+content_scale_size = Vector2i(640, 360)
+content_scale_mode = 1
+content_scale_aspect = 1
+content_scale_stretch = 1
+script = ExtResource("1_oya5r")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(200, 0)

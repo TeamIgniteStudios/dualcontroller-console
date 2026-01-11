@@ -1,0 +1,85 @@
+[gd_scene load_steps=2 format=3 uid="uid://6madosewsfen"]
+
+[ext_resource type="SpriteFrames" uid="uid://d4bqbxflqy05m" path="res://sprites/background.tres" id="1_m10ct"]
+
+[node name="Parallax Background" type="Node2D"]
+z_index = -1
+texture_filter = 1
+skew = -0.2617994
+
+[node name="Layer 3" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.5, 2)
+scroll_offset = Vector2(0, -66)
+repeat_size = Vector2(704, 0)
+autoscroll = Vector2(40, 0)
+repeat_times = 5
+
+[node name="Sprite" type="AnimatedSprite2D" parent="Layer 3"]
+position = Vector2(0, -21)
+scale = Vector2(2, 2)
+sprite_frames = ExtResource("1_m10ct")
+animation = &"layers"
+frame = 2
+
+[node name="Below" type="Polygon2D" parent="Layer 3"]
+scale = Vector2(766, 100)
+color = Color(0.5803922, 0.8352941, 0.9882353, 1)
+offset = Vector2(-0.5, 0)
+polygon = PackedVector2Array(0, 0, 0, 1, 1, 1, 1, 0)
+
+[node name="Layer 2" type="Parallax2D" parent="."]
+scroll_offset = Vector2(0, -50)
+repeat_size = Vector2(704, 0)
+autoscroll = Vector2(70, 0)
+repeat_times = 5
+
+[node name="Sprite" type="AnimatedSprite2D" parent="Layer 2"]
+position = Vector2(0, -21)
+scale = Vector2(2, 2)
+sprite_frames = ExtResource("1_m10ct")
+animation = &"layers"
+frame = 1
+
+[node name="Below" type="Polygon2D" parent="Layer 2"]
+scale = Vector2(764, 100)
+color = Color(0.7294118, 0.9098039, 0.9647059, 1)
+offset = Vector2(-0.5, 0)
+polygon = PackedVector2Array(0, 0, 0, 1, 1, 1, 1, 0)
+
+[node name="Layer 1" type="Parallax2D" parent="."]
+scroll_scale = Vector2(1.5, 0.6)
+scroll_offset = Vector2(0, -25)
+repeat_size = Vector2(672, 0)
+autoscroll = Vector2(100, 0)
+repeat_times = 5
+
+[node name="Sprite" type="AnimatedSprite2D" parent="Layer 1"]
+position = Vector2(0, -22)
+scale = Vector2(2, 2)
+sprite_frames = ExtResource("1_m10ct")
+animation = &"layers"
+frame = 3
+
+[node name="Below" type="Polygon2D" parent="Layer 1"]
+scale = Vector2(760, 100)
+color = Color(0.8509804, 0.9372549, 0.9529412, 1)
+offset = Vector2(-0.5, 0)
+polygon = PackedVector2Array(0, 0, 0, 1, 1, 1, 1, 0)
+
+[node name="Layer 0" type="Parallax2D" parent="."]
+scroll_scale = Vector2(2, 0.4)
+repeat_size = Vector2(644, 0)
+autoscroll = Vector2(155, 0)
+repeat_times = 5
+
+[node name="Sprite" type="AnimatedSprite2D" parent="Layer 0"]
+position = Vector2(0, -23)
+scale = Vector2(2, 2)
+sprite_frames = ExtResource("1_m10ct")
+animation = &"layers"
+
+[node name="Below" type="Polygon2D" parent="Layer 0"]
+scale = Vector2(732, 600)
+color = Color(0.99607843, 0.9411765, 0.90588236, 1)
+offset = Vector2(-0.5, 0)
+polygon = PackedVector2Array(0, 0, 0, 1, 1, 1, 1, 0)

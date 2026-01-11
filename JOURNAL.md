@@ -1,3 +1,12 @@
+# GAME, SUNDAY (11th)
+Welp, it looks like I didn't make it! Hopefully I could get an extention while Rasp helps me with the controller week, but I guess if we don't the budget will be out of pocket. Still though, I've made about 5 hours of progress, and I'd say it looks pretty good!
+
+![The progress on the game. It shows a short opening to a sky with clouds at the bottom, and a grid with a selection that can be moved around.](https://hc-cdn.hel1.your-objectstorage.com/s/v3/e9853ab87b7e653b_battleplane_update___january_11th__sunday.gif)
+
+I also found out you have to make it web accessible... and I literally made it require you to not only download it, but once it's finished you'll need two monitors for it to work. Oops.
+Nothing on this game is final, by the way! The grid especially is just a placeholder until I make better looking UI. The background sprites are taken from Super Cat Tales 2, so I may need to credit them somewhere on the title screen (once I make it). At the end of the day though, that's it! Really hoping for that extention I mentioned earlier, but only time will tell.\
+-Eshan
+
 # GAME, WEDNEDAY (7th)
 Hey, Eshan again! Since I haven't gotten in contact with Rasp much, I've been doing the stuff today as well. However, I haven't really done much, due to being on vacation, co-organizing a local Campfire, and still having to do schoolwork on top of and all that. Still, I've been trying my best to work on the game, and I think I have a solid idea on how to use viewports to make it support the double screen the console will have!
 

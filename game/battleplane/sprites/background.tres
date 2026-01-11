@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" load_steps=6 format=3 uid="uid://d4bqbxflqy05m"]
+
+[ext_resource type="Texture2D" uid="uid://bw6yjktbihgu5" path="res://sprites/background.png" id="1_mlbi5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_18f64"]
+atlas = ExtResource("1_mlbi5")
+region = Rect2(0, 0, 366, 23)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pelvo"]
+atlas = ExtResource("1_mlbi5")
+region = Rect2(0, 23, 382, 21)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_58rvg"]
+atlas = ExtResource("1_mlbi5")
+region = Rect2(0, 44, 383, 21)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8so1e"]
+atlas = ExtResource("1_mlbi5")
+region = Rect2(0, 65, 380, 22)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_18f64")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pelvo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_58rvg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8so1e")
+}],
+"loop": true,
+"name": &"layers",
+"speed": 0.0
+}]
